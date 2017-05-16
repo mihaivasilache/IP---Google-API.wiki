@@ -100,18 +100,18 @@ request to our service, in which there will be integrated the necessary informat
 ![](https://raw.githubusercontent.com/mihaivasilache/IP---Google-API/master/ClassDiagram.png)
 
 ***
-**7. LIST OF MICROSERVICES **
+**7. LIST OF MICROSERVICES**
 
 
 INPUT - OUTPUT
 APIs
 WHAT CAN USER RETRIEVE
 URLs
-Overview
-1. 
+Overview.
+1. Points of interest
+   * 
 2. 
 3. 
-***
 
 
     
