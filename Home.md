@@ -127,8 +127,8 @@ Overview.
       * result:
          * 200 OK will return a point of interest as a JSON dictionary
          * 500 Internal Server Error if any error occurs in the retrieval of data
-2. Transportation
 
+2. Transportation
    * _/taxis?lat=&lng=&radius=_
       * method: **GET**
       * input parameters(all parameters are required):
@@ -139,13 +139,26 @@ Overview.
          * 500 Internal Server Error if any error occurs in the retrieval of data
    * _/route/(travel_mode)_
       * method: **POST**
-      * input parameters
+      * input parameters:
          * **travel_mode** represents how to travel between points of interest; possible values are: walking, driving, transit.
+      * request body:
+         * a list of two points of interest in JSON format between which the route will be created
       * result:
          * 200 OK will return a list of RouteStep objects as JSON
          * 500 Internal Server Error if any error occurs in the retrieval of data
-3. 
+3. Maps
+   * _/maps/points_
+      * method: **POST**
+      * request body:
+         * a list of points of interest as JSON
+      * result:
+         * 200 OK will return a string representing a html page containing javascript code and styling that creates a beautiful map in which the given points of interests are displayed and the user can interact with it
+         * 500 Internal Server Error if any error occurs in the retrieval of data
 
-
-    
-     
+   * _/maps/route_
+      * method: **POST**
+      * request body:
+         * a list of RouteStep objects as JSON
+      * result:
+         * 200 OK will return a string representing a html page containing javascript code and styling which allow to display a beautiful map for which the user can view the route between all the route steps, interact with the map and move from one route step to the next one.
+         * 500 Internal Server Error if any error occurs in the retrieval of data
