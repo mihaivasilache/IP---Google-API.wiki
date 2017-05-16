@@ -102,12 +102,6 @@ request to our service, in which there will be integrated the necessary informat
 ***
 **7. LIST OF MICROSERVICES**
 
-
-INPUT - OUTPUT
-APIs
-WHAT CAN USER RETRIEVE
-URLs
-Overview.
 1. Points of interest
    * _/pointsofinterest?lat=&lng=&radius=_
       * method: **GET**
@@ -119,6 +113,9 @@ Overview.
       * result:
          * 200 OK will return a JSON formatted list of points of interest
          * 500 Internal Server Error if any error occurs in the retrieval of data
+      * _example_:
+         * _request_:
+         * _result_:
    * _/pointsofinterest/(place_id)/(key)_
       * method: **GET**
       * input parameters
