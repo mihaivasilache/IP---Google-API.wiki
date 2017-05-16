@@ -109,7 +109,8 @@ WHAT CAN USER RETRIEVE
 URLs
 Overview.
 1. Points of interest
-   * 
+   * /pointsofinterest?lat=&lng=&radius=
+   *   * pisi
 2. 
 3. 
 
