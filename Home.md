@@ -42,6 +42,9 @@
 ***
 **5. REQUIREMENTS ENGINEERING USE CASES:**
 
+  
+![ARCHITECTURE DIAGRAM](https://github.com/mihaivasilache/IP---Google-API/blob/master/ARCHITECTURE%20OF%20APPLICATION.png?raw=true)
+
   ![USE CASES DIAGRAM](https://raw.githubusercontent.com/mihaivasilache/IP---Google-API/0af82320895728ae843c550819a7e441124fa575/Copy%20of%20Untitled%20Diagram.png)
 
 
