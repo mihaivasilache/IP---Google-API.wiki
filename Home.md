@@ -10,7 +10,9 @@
      A dispatcher redirects the request of the user to the needed microservice, offering both independence and consistency to the three microservices. 
 
   2. This application will be integrated with the whole project by including the dispatcher containing the collection of microservices.
-
+  
+![ARCHITECTURE DIAGRAM](https://github.com/mihaivasilache/IP---Google-API/blob/master/ARCHITECTURE%20OF%20APPLICATION.png?raw=true)
+   
   3. The impacting limit of the API will be the geographic location for which the data is collected, the location being the one requested by the user. It can be chosen from any part of the world.
 
 ***
@@ -42,32 +44,75 @@
 ***
 **5. REQUIREMENTS ENGINEERING USE CASES:**
 
-  
-![ARCHITECTURE DIAGRAM](https://github.com/mihaivasilache/IP---Google-API/blob/master/ARCHITECTURE%20OF%20APPLICATION.png?raw=true)
+**3. USE CASES:**	
+   
+  1. As a user, I will be able to see all the points of interest from a certain area, defined relative to a center point, which has a latitude and a longitude, on a particular radius. 
+  2. As a user, I will be able to see further information about a chosen point of interest.
+  3. As a user, I will be able to filter the information I see about a particular point of interest.
+  4. As a user, I will be able to see a list of all the transportation methods in a particular area, defined relative to a center point, which has a latitude and a longitude, on a particular radius.
+  5. As a user, I will be able to see further information about the transportation methods.
+  6. As a user, I will be able to see on a map all the points of interest from a certain area, defined relative to a center point, which has a latitude and a longitude, on a particular radius.
+  7. As a user, I will be able to see further information about a POI on the map, only by pointing to it.
+  8. As a user, I will be able to see routes with intermediate chosen points of interest.
 
-  ![USE CASES DIAGRAM](https://raw.githubusercontent.com/mihaivasilache/IP---Google-API/0af82320895728ae843c550819a7e441124fa575/Copy%20of%20Untitled%20Diagram.png)
+![USE CASES DIAGRAM](https://raw.githubusercontent.com/mihaivasilache/IP---Google-API/0af82320895728ae843c550819a7e441124fa575/Copy%20of%20Untitled%20Diagram.png)
+   	
+  1. If the user wants to get information about a particular POI, the associated software application will make a POST 
+request to our service, in which there will be integrated the necessary information formatted as a JSON. There will be further identified the particular POI, by name, type and geolocation, which are contained in the input JSON. There will be sent back a JSON that contains all the details about that POI. 
+
+  2. If the user wants to get a list of POIs in a specific area, the associated software application will make a POST request to our service in which there will be integrated the necessary information formated as a JSON. This will contain the location and optionally the POI and the output type (IFRAME with a map or a JSON). There will be sent back a JSON that contains all the details about that POIs or an IFRAME with a map.
+
+  3. If the user wants to get a route between multiple points, the associated software application will make a POST request to our service in which there will be provided a JSON that identifies the particular points. This will contain the geolocation and the transportation type (by foot, by car (taxi, rented or personal), public transportation) and the output type (IFRAME / JSON) . There will be sent back a JSON with the desired information or an IFRAME with the required route. 
 
 
 ***
-**5. SYSTEM REQUIREMENTS:**
-  
+**5. ACTORS AND OBJECTIVES:**
+
+  1. The main actors are the software applications, which retrieve information about local points of interests and available vehicles for travelling between them, with further options of passing through intermediate checkpoints.
+  2. Objectives:	
+     * a software application should receive details about a specific POI, when needed;
+     * a software application should receive details about POIs in a specific area as a JSON or as a map, when needed;
+     * a software application should receive a route passing through multiple points, when needed;
+     * a software application should receive a list with transportation options and further information about them, when 
+       needed;
+
 ***
-**5. MICROSERVICES LIST:**
+**6. SYSTEM REQUIREMENTS:**
+
+  1. Audit:
+     Our module will be under audit due to the fact that part of it is being tracked internally by a git system and each microservice has its own folder in which the corresponding subteam uploads the sources. This approach of working with microservices provides a useful way of auditing who has done changes and when. Consequently, there will always be known the person who is the most appropriate for solving breaking changes.
+     
+  2. Availability:
+     The module will almost always be available as it will be hosted on a server maintained by other authority that will guarantee the uptime and will manage the possible downtimes. 
+  
+  3. Performance:
+     The system will be able to scale because of the division of the load between the microservices. Eventually, further microservices can be done. This provides clients with reliability even if the the number of the request is growing. 
+
+  4. Reliability:
+     Our information is being provided by Google Places API and Google Maps API, which are highly reliable. 
+
+  5. Interfacing:
+     Each service is represented as a RESTful API which can be either called directly or eventually mapped to a central dispatcher.
+
+  6. Data Format:
+     All of our data will be formatted in the general accepted and widely recognized format, JSON.   
+  
+![](https://raw.githubusercontent.com/mihaivasilache/IP---Google-API/master/ClassDiagram.png)
+
+***
+**7. LIST OF MICROSERVICES **
+
+
+INPUT - OUTPUT
+APIs
+WHAT CAN USER RETRIEVE
+URLs
+Overview
+1.
+2.
+3.
 
 
 
-
-
-
-
-
-
-
-
-
-
-
- 
-
-
-
+    
+     
