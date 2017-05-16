@@ -110,7 +110,16 @@ URLs
 Overview.
 1. Points of interest
    * /pointsofinterest?lat=&lng=&radius=
-      * pisi
+      * input parameters(all parameters are required):
+         * lat and lng specify the GPS coordinates of the point from where to search nearby points of interests
+         * radius determines the area of coverage from which the nearby poi's will be retrieved
+      * headers:
+         * types headers(optional) contains a list of types of points of interests to be retrieved in CSV format
+   * /pointsofinterest/(place_id)/(key)
+      * input parameters
+         * place_id specifies the id of the point of interest found in Google APIs from which details about that specific poi will be retrieved(parameter mandatory)
+         * key represents what attribute to be retrieved from the details of that points of interest, only the value will be returned
+
 2. 
 3. 
 
