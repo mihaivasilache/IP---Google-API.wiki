@@ -110,17 +110,40 @@ URLs
 Overview.
 1. Points of interest
    * _/pointsofinterest?lat=&lng=&radius=_
+      * method: **GET**
       * input parameters(all parameters are required):
          * **lat** and **lng** specify the GPS coordinates of the point from where to search nearby points of interests
          * **radius** determines the area of coverage from which the nearby poi's will be retrieved
       * headers:
-         * **types** headers(optional) contains a list of types of points of interests to be retrieved in CSV format
+         * **types** headers(optional) contains a list of types of points of interests to be retrieved in CSV format; an available list of possible values can be found [here](https://developers.google.com/places/supported_types).
+      * result:
+         * 200 OK will return a JSON formatted list of points of interest
+         * 500 Internal Server Error if any error occurs in the retrieval of data
    * _/pointsofinterest/(place_id)/(key)_
+      * method: **GET**
       * input parameters
          * **place_id** specifies the id of the point of interest found in Google APIs from which details about that specific poi will be retrieved(parameter mandatory)
          * **key** represents what attribute to be retrieved from the details of that points of interest, only the value will be returned
+      * result:
+         * 200 OK will return a point of interest as a JSON dictionary
+         * 500 Internal Server Error if any error occurs in the retrieval of data
+2. Transportation
 
-2. 
+   * _/taxis?lat=&lng=&radius=_
+      * method: **GET**
+      * input parameters(all parameters are required):
+         * **lat** and **lng** specify the GPS coordinates
+         * **radius** determines the area of coverage for nearby taxi services
+      * result:
+         * 200 OK will return a JSON formatted list of taxis objects
+         * 500 Internal Server Error if any error occurs in the retrieval of data
+   * _/route/(travel_mode)_
+      * method: **POST**
+      * input parameters
+         * **travel_mode** represents how to travel between points of interest; possible values are: walking, driving, transit.
+      * result:
+         * 200 OK will return a list of RouteStep objects as JSON
+         * 500 Internal Server Error if any error occurs in the retrieval of data
 3. 
 
 
