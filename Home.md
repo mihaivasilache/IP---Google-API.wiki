@@ -110,7 +110,7 @@ URLs
 Overview.
 1. Points of interest
    * /pointsofinterest?lat=&lng=&radius=
-   *   * pisi
+      * pisi
 2. 
 3. 
 
