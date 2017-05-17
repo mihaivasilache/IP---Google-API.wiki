@@ -114,8 +114,82 @@ request to our service, in which there will be integrated the necessary informat
          * 200 OK will return a JSON formatted list of points of interest
          * 500 Internal Server Error if any error occurs in the retrieval of data
       * _example_:
-         * _request_:
+         * _request_: [http://localhost:5110/pointsofinterest?lng=-121.8614281070052&lat=37.30749868231293&radius=20000](http://localhost:5110/pointsofinterest?lng=-121.8614281070052&lat=37.30749868231293&radius=20000)
          * _result_:
+`[`
+
+    `{`
+        `"formattedNumber": null,`
+        `"website": null,`
+        `"types": [`
+            `"locality",`
+            `"political"`
+        `],`
+        `"address": null,`
+        `"icon": "https://maps.gstatic.com/mapfiles/place_api/icons/geocode-71.png",`
+        `"rating": 0,`
+        `"description": null,`
+        `"url": null,`
+        `"reference": null,`
+        `"reviews": [ ],`
+        `"locationId": "ChIJT608vzr5sUARKKacfOMyBqw",`
+        `"name": "Bucharest",`
+        `"vicinity": null,`
+        `"location": {`
+            `"x": 44.4267674,`
+            `"y": 26.1025384`
+        `},`
+        `"id": null`
+    `},`
+    `{`
+        `"formattedNumber": null,`
+        `"website": null,`
+        `"types": [`
+            `"premise",`
+            `"point_of_interest",`
+            `"establishment"`
+        `],`
+        `"address": null,`
+        `"icon": "https://maps.gstatic.com/mapfiles/place_api/icons/geocode-71.png",`
+        `"rating": 0,`
+        `"description": null,`
+        `"url": null,`
+        `"reference": null,`
+        `"reviews": [ ],`
+        `"locationId": "ChIJDXy4APf-sUARIKGzyMmCGBc",`
+        `"name": "Asmita Gardens",`
+        `"vicinity": null,`
+        `"location": {`
+            `"x": 44.4063869,`
+            `"y": 26.1245288`
+        `},`
+        `"id": null`
+    `},`
+    `{`
+        `"formattedNumber": null,`
+        `"website": null,`
+        `"types": [`
+            `"premise",`
+            `"point_of_interest",`
+            `"establishment"`
+        `],`
+        `"address": null,`
+        `"icon": "https://maps.gstatic.com/mapfiles/place_api/icons/geocode-71.png",`
+        `"rating": 0,`
+        `"description": null,`
+        `"url": null,`
+        `"reference": null,`
+        `"reviews": [ ],`
+        `"locationId": "ChIJ27eWmZYBskART3J5Oodz1lk",`
+        `"name": "20th Residence",`
+        `"vicinity": null,`
+        `"location": {`
+            `"x": 44.4472549,`
+            `"y": 26.0433836`
+        `},`
+        `"id": null`
+    `}, ...`
+`]`
    * _/pointsofinterest/(place_id)/(key)_
       * method: **GET**
       * input parameters
@@ -124,6 +198,35 @@ request to our service, in which there will be integrated the necessary informat
       * result:
          * 200 OK will return a point of interest as a JSON dictionary
          * 500 Internal Server Error if any error occurs in the retrieval of data
+      * _example_:
+         * _request_: [http://localhost:5110/pointsofinterest/ChIJ57yPkib_sUARYysoMtnFzt8](http://localhost:5110/pointsofinterest/ChIJ57yPkib_sUARYysoMtnFzt8)
+         * _result_:
+`{`
+
+    `"formattedNumber": "+40 21 650 5555",`
+    `"website": "http://www.hotelmoxaro.bestnorthernhotels.com/",`
+    `"types": [`
+        `"lodging",`
+        `"point_of_interest",`
+        `"establishment"`
+    `],`
+    `"address": "129 Calea Victoriei crossroads, 2-4 Mihail Moxa Street, 010962,, BucureÈ™ti, Romania",`
+    `"icon": "https://maps.gstatic.com/mapfiles/place_api/icons/lodging-71.png",`
+    `"rating": 4.3,`
+    `"description": "GOOGLE",`
+    `"url": "https://maps.google.com/?cid=16127044852300393315",`
+    `"reference": "CmRSAAAAtmq-aSdnqstfVOOxr2f-zXkFyDb_5Ysp4TL6ct3O7WM4Rff-uGl8jpi2CjXKh65wsk_lFtrnS1Bj-an8M2ot0YbC3OzBQJCuDZ4jsS1Fgzbf-mbAkV_BjpUIMba19gPQEhBoNXYr8HN0yH0p0oxZ95KtGhSZfBwn5OxbPzmA5wEYCCjucnPFqA",`
+    `"reviews": [ ],`
+    `"locationId": "ChIJ57yPkib_sUARYysoMtnFzt8",`
+    `"name": "Le Boutique Hotel Moxa",`
+    `"vicinity": "129 Calea Victoriei crossroads, 2-4 Mihail Moxa Street, 010962,, BucureÈ™ti",`
+    `"location": {`
+        `"x": 44.4465865,`
+        `"y": 26.0896299`
+    `},`
+    `"id": null`
+
+`}`
 
 2. Transportation
    * _/taxis?lat=&lng=&radius=_
@@ -134,6 +237,35 @@ request to our service, in which there will be integrated the necessary informat
       * result:
          * 200 OK will return a JSON formatted list of taxis objects
          * 500 Internal Server Error if any error occurs in the retrieval of data
+      * _example:_
+         * _request:_ [http://localhost:5110/taxis?lng=26.096306&lat=44.439663&radius=20000](http://localhost:5110/taxis?lng=26.096306&lat=44.439663&radius=20000)
+         * _response:_
+`[`
+
+    `{`
+        `"phnoeNumber": "0767 917 795",`
+        `"city": "",`
+        `"price": 0,`
+        `"rating": 0,`
+        `"location": {`
+            `"x": 44.56310679999999,`
+            `"y": 25.9486176`
+        `},`
+        `"taxiName": "Taxi Buftea"`
+    `},`
+    `{`
+        `"phnoeNumber": "0720 242 242",`
+        `"city": "",`
+        `"price": 0,`
+        `"rating": 0,`
+        `"location": {`
+            `"x": 44.551118,`
+            `"y": 26.070543`
+        `},`
+        `"taxiName": "Otopeni Taxi"`
+    `}`
+
+`]`
    * _/route/(travel_mode)_
       * method: **POST**
       * input parameters:
@@ -143,6 +275,107 @@ request to our service, in which there will be integrated the necessary informat
       * result:
          * 200 OK will return a list of RouteStep objects as JSON
          * 500 Internal Server Error if any error occurs in the retrieval of data
+      * _example:_
+         * _request:_ [http://localhost:5110/route/walking](http://localhost:5110/route/walking) _**with body**_ `[`
+	`{`
+
+    `"formattedNumber": null,`
+    `"website": null,`
+    `"types": [`
+        `"premise",`
+        `"point_of_interest",`
+        `"establishment"`
+    `],`
+    `"address": null,`
+    `"icon": "https://maps.gstatic.com/mapfiles/place_api/icons/geocode-71.png",`
+    `"rating": 0,`
+    `"description": null,`
+    `"url": null,`
+    `"reference": null,`
+    `"reviews": [ ],`
+    `"locationId": "ChIJDXy4APf-sUARIKGzyMmCGBc",`
+    `"name": "Asmita Gardens",`
+    `"vicinity": null,`
+    `"location": {`
+        `"x": 44.4063869,`
+        `"y": 26.1245288`
+    `},`
+    `"id": null`
+
+`},`
+`{`
+
+    `"formattedNumber": null,`
+    `"website": null,`
+    `"types": [`
+        `"premise",`
+        `"point_of_interest",`
+        `"establishment"`
+    `],`
+    `"address": null,`
+    `"icon": "https://maps.gstatic.com/mapfiles/place_api/icons/geocode-71.png",`
+    `"rating": 0,`
+    `"description": null,`
+    `"url": null,`
+    `"reference": null,`
+    `"reviews": [ ],`
+    `"locationId": "ChIJ27eWmZYBskART3J5Oodz1lk",`
+    `"name": "20th Residence",`
+    `"vicinity": null,`
+    `"location": {`
+        `"x": 44.4472549,`
+        `"y": 26.0433836`
+    `},`
+    `"id": null`
+
+`}`
+`]`
+         * _result:_
+`[`
+  `{`
+    `"duration": "1 min",`
+    `"instructions": "Head <b>west</b><div style=\"font-size:0.9em\">Restricted usage road</div>",`
+    `"startLocation": {`
+      `"x": 44.4063587,`
+      `"y": 26.124514`
+    `},`
+    `"distance": "27 m",`
+    `"endLocation": {`
+      `"x": 44.4064439,`
+      `"y": 26.1241983`
+    `},`
+    `"travelMode": "WALKING"`
+  `},`
+  `{`
+    `"duration": "1 min",`
+    `"instructions": "Turn <b>right</b> toward <b>Strada GlÄƒdiÈ›ei</b>",`
+    `"startLocation": {`
+      `"x": 44.4064439,`
+      `"y": 26.1241983`
+    `},`
+    `"distance": "55 m",`
+    `"endLocation": {`
+      `"x": 44.4067848,`
+      `"y": 26.1240627`
+    `},`
+    `"travelMode": "WALKING"`
+  `},`
+  `{`
+    `"duration": "1 min",`
+    `"instructions": "Turn <b>right</b> toward <b>Strada GlÄƒdiÈ›ei</b>",`
+    `"startLocation": {`
+      `"x": 44.4067848,`
+      `"y": 26.1240627`
+    `},`
+    `"distance": "16 m",`
+    `"endLocation": {`
+      `"x": 44.4069174,`
+      `"y": 26.1241336`
+    `},`
+    `"travelMode": "WALKING"`
+  `},`
+  `...` 
+`]`
 3. Maps
    * _/maps/points_
       * method: **POST**
