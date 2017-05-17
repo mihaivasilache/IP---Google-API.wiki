@@ -116,7 +116,7 @@ request to our service, in which there will be integrated the necessary informat
       * _example_:
          * _request_: [http://localhost:5110/pointsofinterest?lng=-121.8614281070052&lat=37.30749868231293&radius=20000](http://localhost:5110/pointsofinterest?lng=-121.8614281070052&lat=37.30749868231293&radius=20000)
          * _result_:
-`[`
+     `[`
 
     `{`
         `"formattedNumber": null,`
