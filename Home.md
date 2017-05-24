@@ -393,7 +393,7 @@ request to our service, in which there will be integrated the necessary informat
          * 500 Internal Server Error if any error occurs in the retrieval of data
 
 **************************************************************************************************************************
-******************************** REAL USE CASES FOR THE ENTIRE APPLICATION ***********************************************
+                                REAL USE CASES FOR THE ENTIRE APPLICATION
                                          ***** OUR MODULE ******
 1. As users, large groups of students can use the application during trips; they would experience a more easier way of establishing their routes;
 2. As users, students at the Faculty of Geography can use the application to visualize and learn interactively;
