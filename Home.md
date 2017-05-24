@@ -392,8 +392,20 @@ request to our service, in which there will be integrated the necessary informat
          * 200 OK will return a string representing a html page containing javascript code and styling which allow to display a beautiful map for which the user can view the route between all the route steps, interact with the map and move ffrom one route step to the next one.
          * 500 Internal Server Error if any error occurs in the retrieval of data
 
-*******************
-***** REAL USE CASES FOR THE ENTIRE APPLICATION *****
+**************************************************************************************************************************
+******************************** REAL USE CASES FOR THE ENTIRE APPLICATION ***********************************************
+                                         ***** OUR MODULE ******
+1. As users, large groups of students can use the application during trips; they would experience a more easier way of establishing their routes;
+2. As users, students at the Faculty of Geography can use the application to visualize and learn interactively;
+3. As users, people who want to develop personalized car navigators can use the application and further add functionalities;
+4. As a user, I can design my route, taking into account intermediate points, knowing each possibility of public transport, at any time;
+5. As a user, a tourism company can use the application in order to design more routes and send them to the large group of tourists who benefit from the services provided by the company;
+6. As users, people can use the module for organizing marches and protests, by designing the routes before;
+7. As a user, I can check the program of institutions before going there, so that I save time;
+8. As a user, I can get in contact with persons from different institutions, for asking questions by phone, this way saving time;
+9. As users, the one who organize events can use the application because they can check the points of interests, as well as their contact information and program. 
+
+                                            ******* PROJECT *******
 1. The information provided regarding the points of interest makes it easier for the tourists who want to visit a certain 
 area and wish to have a portable, persistent and trustworthy source of interest. 
 2. The information provided by the local agencies is useful also for the residents to keep evidence of some parameters, like pollution, transportation and diseases rate. 
@@ -401,7 +413,7 @@ area and wish to have a portable, persistent and trustworthy source of interest.
 4. The information can be consulted by anyone who wants to develop a service in the field of local administration. The fact that all the information is gathered together represents a great advantage. For example, if a person wants to develop a software with which to monitor the public transport and send live information to people, then he can first consult the information provided by our application, in order to check what is already existing.
 5. Any user who wants a diversity of suggestion for POIs like restaurants or places to visit in the nearby can use the application and on the basis of user profiling, he will get further more suggestions that he didn't consider yet.
 6. The application can be further developed, so that it support a feedback system, through which people offer feedback to the different administration issues. Then, it might also be used by the ones who work in the administration field, to prioritize their activity, so that they answer to people's suggestions. 
-
+7. The application can be used by anyone who wants a service from a public institution and can do this by phone or by checking the information provided by the application, this way saving time; 
 
 
 
