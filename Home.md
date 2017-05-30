@@ -226,7 +226,43 @@ request to our service, in which there will be integrated the necessary informat
     `"id": null`
 
 `}`
-
+   * _/pointsofinterest/byaddress
+      * method: **POST**
+      * body
+         * a list of strings in json format; example:
+            `["1600+Amphitheatre+Parkway,+Mountain+View,+CA"]`
+            * the strings in the array must be valid addresses and if there are more results with one address, it will be retrieved only the first result
+      * result:
+         * 200 OK will return a list of points of interest as a JSON
+         * 500 Internal Server Error if any error occurs in the retrieval of data
+      * _example_:
+         * _request_: [http://localhost:5110/pointsofinterest/byaddress](http://localhost:5110/pointsofinterest/byaddress) with body:
+`["1600+Amphitheatre+Parkway,+Mountain+View,+CA"]` and header: `"Content-Type": "application/json"`
+         * _result_:
+`[`
+  `{`
+    `"formattedNumber": null,`
+    `"website": null,`
+    `"types": [`
+      `"premise"`
+    `],`
+    `"address": "Google Bldg 41, 1600 Amphitheatre Pkwy, Mountain View, CA 94043, USA",`
+    `"icon": "https://maps.gstatic.com/mapfiles/place_api/icons/geocode-71.png",`
+    `"rating": 0,`
+    `"description": "GOOGLE",`
+    `"url": "https://maps.google.com/?q=Google+Building+41&ftid=0x808fba02f3d60bc5:0x6bc3b76cb42de9de",`
+    `"reference": "CmRbAAAAVzve6uaYJGVAeipsCNGUIPCt0mKDCT9Tm9ha0sIZZGRPmATr-AYnncUx8XqBlLGE_DS68uRaBQzUfSDvyC96E0IlJWV6jr8DZ8i6nu6hVK-tjCzekHgPdPThARU1SWAoEhC7gIFs8kOb3JCQLDTePm8IGhQM7DrXmtXt1HLKXDgHxLsZgyJpfA",`
+    `"reviews": [],`
+    `"locationId": "ChIJxQvW8wK6j4AR3ukttGy3w2s",`
+    `"name": "Google Building 41",`
+    `"vicinity": "Mountain View",`
+    `"location": {`
+      `"x": 37.4224082,`
+      `"y": -122.0856086`
+    `},`
+    `"id": null`
+  `}`
+`]`
 2. Transportation
    * _/taxis?lat=&lng=&radius=_
       * method: **GET**
